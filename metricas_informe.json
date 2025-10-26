@@ -1,0 +1,55 @@
+{
+  "dataset": {
+    "filas_originales": 541909,
+    "filas_limpio": 392692,
+    "clientes_unicos": 4338,
+    "filas_sin_customer_id": 135080,
+    "transacciones_cancelacion": 9288,
+    "transacciones_precio_cero": 2515
+  },
+  "clustering": {
+    "silhouette_score_kmeans": 0.3365174636950013,
+    "davies_bouldin_kmeans": 1.0483361748315712,
+    "n_clusters": 3,
+    "outliers_dbscan": 62,
+    "outliers_porcentaje": 1.4292300599354542
+  },
+  "segmentos": {
+    "cluster_0": {
+      "nombre": "🌟 Clientes Estrella (VIPs)",
+      "tamano": 769,
+      "porcentaje": 17.7,
+      "clv_promedio": 7898.46,
+      "clv_total": 6073917.28,
+      "porcentaje_ingresos": 68.3,
+      "frecuencia_promedio": 13.3,
+      "recencia_promedio": 17.1,
+      "aov_promedio": 653.51,
+      "tenure_promedio": 293.1
+    },
+    "cluster_1": {
+      "nombre": "⚠️ En Riesgo/Hibernando",
+      "tamano": 1872,
+      "porcentaje": 43.2,
+      "clv_promedio": 361.0,
+      "clv_total": 675785.35,
+      "porcentaje_ingresos": 7.6,
+      "frecuencia_promedio": 1.4,
+      "recencia_promedio": 167.4,
+      "aov_promedio": 288.22,
+      "tenure_promedio": 28.3
+    },
+    "cluster_2": {
+      "nombre": "📈 Potenciales/Leales",
+      "tamano": 1697,
+      "porcentaje": 39.1,
+      "clv_promedio": 1259.58,
+      "clv_total": 2137506.26,
+      "porcentaje_ingresos": 24.1,
+      "frecuencia_promedio": 3.4,
+      "recencia_promedio": 44.2,
+      "aov_promedio": 453.54,
+      "tenure_promedio": 169.5
+    }
+  }
+}
